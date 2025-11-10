@@ -2,11 +2,11 @@
 ## About me / Sobre mi
 ### English
 Hi, i'm ITC engineer.
-I'm 24 years old
+I'm 25 years old
 
 ### Spanish
 Hola, soy ingeniero en TIC's.
-Tengo 24 años 
+Tengo 25 años 
 
 # 📫 How to reach me: ...
 [![Linkdin](https://img.shields.io/badge/Conéctate%20en%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adolfo-angel-martínez-mercado-48581ab2)
